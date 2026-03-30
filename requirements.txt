@@ -1,0 +1,7 @@
+anthropic
+python-dotenv
+matplotlib
+numpy
+scipy
+pandas
+seaborn

@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "katex": "^0.16.44",
+    "markdown-it": "^14.1.1",
+    "markdown-it-katex": "^2.0.3",
+    "puppeteer": "^24.40.0"
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Environment
+.env
+
+# Generated files
+notes.html
+notes.pdf
+pngs/
+
+# Generated output
+outputs/
+
+# Source PDFs (course materials)
+pdfs/
+
+# Scratch work
+planning/
+
+# IDE
+.vscode/
